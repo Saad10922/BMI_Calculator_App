@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="accent_blue">#8AB4F8</color>
+    <color name="underweight_color">#8AB4F8</color>  <!-- Blue -->
+    <color name="normal_color">#34D399</color>      <!-- Green -->
+    <color name="overweight_color">#FBBF24</color>  <!-- Yellow/Amber -->
+    <color name="obese_color">#F87171</color>       <!-- Red -->
+</resources>
